@@ -1,0 +1,284 @@
+{
+  "feature_name": "[Feature Name]",
+  "global_status": "in_progress",
+  "current_step_id": "1",
+  "last_updated": "2026-04-07T00:00:00Z",
+  "steps": [
+    {
+      "id": "1",
+      "name": "Input Intake",
+      "status": "pending",
+      "outputs": [],
+      "tasks": [
+        {
+          "id": "1.1",
+          "description": "Validate source materials and TEMPLATE_GUIDE.md",
+          "status": "pending",
+          "manifest_files": [
+            {"path": "feature_description.md", "status": "pending", "checksum": "", "rationale": ""},
+            {"path": "web/TEMPLATE_GUIDE.md", "status": "pending", "checksum": "", "rationale": ""},
+            {"path": "mobile/TEMPLATE_GUIDE.md", "status": "pending", "checksum": "", "rationale": ""}
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2",
+      "name": "Discovery & Dependency Mapping",
+      "status": "pending",
+      "outputs": [],
+      "tasks": [
+        {
+          "id": "2.1",
+          "description": "Run discovery and map project dependencies",
+          "status": "pending",
+          "manifest_files": [
+            {"path": "feature_description.md", "status": "pending", "checksum": "", "rationale": ""}
+          ]
+        }
+      ]
+    },
+    {
+      "id": "3",
+      "name": "Audit & Compliance",
+      "status": "pending",
+      "outputs": [],
+      "tasks": [
+        {
+          "id": "3.1",
+          "description": "Verify compliance with tech stack standards",
+          "status": "pending",
+          "manifest_files": [
+            {"path": "feature_description.md", "status": "pending", "checksum": "", "rationale": ""},
+            {"path": "web/TEMPLATE_GUIDE.md", "status": "pending", "checksum": "", "rationale": ""}
+          ]
+        }
+      ]
+    },
+    {
+      "id": "4",
+      "name": "Data Extraction",
+      "status": "pending",
+      "outputs": ["analysis_data_dictionary.md"],
+      "tasks": [
+        {
+          "id": "4.1",
+          "description": "Extract data entities → analysis_data_dictionary.md",
+          "status": "pending",
+          "manifest_files": [
+            {"path": "feature_description.md", "status": "pending", "checksum": "", "rationale": ""}
+          ]
+        }
+      ]
+    },
+    {
+      "id": "5",
+      "name": "Logic Identification",
+      "status": "pending",
+      "outputs": ["analysis_validation_logic.md"],
+      "tasks": [
+        {
+          "id": "5.1",
+          "description": "Identify logic rules → analysis_validation_logic.md",
+          "status": "pending",
+          "manifest_files": [
+            {"path": "feature_description.md", "status": "pending", "checksum": "", "rationale": ""},
+            {"path": "analysis_data_dictionary.md", "status": "pending", "checksum": "", "rationale": ""}
+          ]
+        }
+      ]
+    },
+    {
+      "id": "6",
+      "name": "Workflow Sequencing",
+      "status": "pending",
+      "outputs": ["analysis_user_workflows.md"],
+      "tasks": [
+        {
+          "id": "6.1",
+          "description": "Map workflows → analysis_user_workflows.md",
+          "status": "pending",
+          "manifest_files": [
+            {"path": "feature_description.md", "status": "pending", "checksum": "", "rationale": ""},
+            {"path": "analysis_data_dictionary.md", "status": "pending", "checksum": "", "rationale": ""},
+            {"path": "analysis_validation_logic.md", "status": "pending", "checksum": "", "rationale": ""}
+          ]
+        }
+      ]
+    },
+    {
+      "id": "7",
+      "name": "Analysis Validation (HITL)",
+      "status": "pending",
+      "validated": false,
+      "outputs": ["analysis_summary.md"],
+      "tasks": [
+        {
+          "id": "7.1",
+          "description": "Generate analysis_summary.md and request user validation",
+          "status": "pending",
+          "manifest_files": [
+            {"path": "analysis_data_dictionary.md", "status": "pending", "checksum": "", "rationale": ""},
+            {"path": "analysis_validation_logic.md", "status": "pending", "checksum": "", "rationale": ""},
+            {"path": "analysis_user_workflows.md", "status": "pending", "checksum": "", "rationale": ""}
+          ]
+        }
+      ]
+    },
+    {
+      "id": "8",
+      "name": "Technical Design",
+      "status": "pending",
+      "outputs": ["design_decision_log.md"],
+      "tasks": [
+        {
+          "id": "8.1",
+          "description": "Draft design_decision_log.md and architectural plan",
+          "status": "pending",
+          "manifest_files": [
+            {"path": "analysis_summary.md", "status": "pending", "checksum": "", "rationale": ""}
+          ]
+        }
+      ]
+    },
+    {
+      "id": "9",
+      "name": "Schema Build",
+      "status": "pending",
+      "outputs": ["design_database_schema.sql"],
+      "tasks": [
+        {
+          "id": "9.1",
+          "description": "Generate database schema based on technical design",
+          "status": "pending",
+          "manifest_files": [
+            {"path": "design_decision_log.md", "status": "pending", "checksum": "", "rationale": ""}
+          ]
+        }
+      ]
+    },
+    {
+      "id": "10",
+      "name": "Schema Validation",
+      "status": "pending",
+      "outputs": ["schema_validation_report.md"],
+      "tasks": [
+        {
+          "id": "10.1",
+          "description": "Purely technical validation of the schema",
+          "status": "pending",
+          "manifest_files": [
+            {"path": "design_database_schema.sql", "status": "pending", "checksum": "", "rationale": ""}
+          ]
+        }
+      ]
+    },
+    {
+      "id": "11",
+      "name": "API Build",
+      "status": "pending",
+      "outputs": ["design_api_spec.yaml"],
+      "tasks": [
+        {
+          "id": "11.1",
+          "description": "Build API contracts and backend code",
+          "status": "pending",
+          "manifest_files": [
+            {"path": "design_database_schema.sql", "status": "pending", "checksum": "", "rationale": ""}
+          ]
+        }
+      ]
+    },
+    {
+      "id": "12",
+      "name": "API Validation",
+      "status": "pending",
+      "outputs": ["api_validation_report.md"],
+      "tasks": [
+        {
+          "id": "12.1",
+          "description": "Purely technical validation of the API",
+          "status": "pending",
+          "manifest_files": [
+            {"path": "design_api_spec.yaml", "status": "pending", "checksum": "", "rationale": ""}
+          ]
+        }
+      ]
+    },
+    {
+      "id": "13",
+      "name": "UI Components Build",
+      "status": "pending",
+      "outputs": [],
+      "tasks": [
+        {
+          "id": "13.1",
+          "description": "Build stateless UI components based on feature description",
+          "status": "pending",
+          "manifest_files": [
+            {"path": "feature_description.md", "status": "pending", "checksum": "", "rationale": ""}
+          ]
+        }
+      ]
+    },
+    {
+      "id": "14",
+      "name": "UI Components Validation",
+      "status": "pending",
+      "outputs": ["ui_component_test_report.md"],
+      "tasks": [
+        {
+          "id": "14.1",
+          "description": "Run unit testing on isolated UI components",
+          "status": "pending",
+          "manifest_files": []
+        }
+      ]
+    },
+    {
+      "id": "15",
+      "name": "Web Page Build",
+      "status": "pending",
+      "outputs": [],
+      "tasks": [
+        {
+          "id": "15.1",
+          "description": "Assemble web pages and integrate API",
+          "status": "pending",
+          "manifest_files": [
+            {"path": "design_api_spec.yaml", "status": "pending", "checksum": "", "rationale": ""}
+          ]
+        }
+      ]
+    },
+    {
+      "id": "16",
+      "name": "Web Page Validation",
+      "status": "pending",
+      "outputs": ["integration_test_report.md"],
+      "tasks": [
+        {
+          "id": "16.1",
+          "description": "Run integration tests against web pages",
+          "status": "pending",
+          "manifest_files": [
+            {"path": "analysis_user_workflows.md", "status": "pending", "checksum": "", "rationale": ""},
+            {"path": "analysis_validation_logic.md", "status": "pending", "checksum": "", "rationale": ""}
+          ]
+        }
+      ]
+    }
+  ],
+  "conflicts": [],
+  "config": {
+    "context_isolation": true,
+    "auto_reentry": true,
+    "global_whitelist": [
+      "src/types/**/*.ts",
+      "src/constants/**/*.ts",
+      "web/TEMPLATE_GUIDE.md",
+      "templates/**/*.md"
+    ],
+    "isolation_prompt": "@file:isolation_prompt.md"
+  }
+}
